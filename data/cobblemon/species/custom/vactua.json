@@ -1,14 +1,14 @@
 {
   "implemented": true,
-  "nationalPokedexNumber": 1521,
-  "name": "Atharfang",
+  "nationalPokedexNumber": 1522,
+  "name": "Vactua",
   "primaryType": "Steel",
   "secondaryType": "Psychic",
   "maleRatio": 0.5,
   "height": 13,
   "weight": 1,
   "pokedex": [
-    "cobblemon.species.atharfang.desc"
+    "cobblemon.species.vactua.desc"
   ],
   "labels": [
     "genpurg"
