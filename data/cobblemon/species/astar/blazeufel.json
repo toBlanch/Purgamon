@@ -1,6 +1,6 @@
 {
   "implemented": true,
-  "nationalPokedexNumber": 1515,
+  "nationalPokedexNumber": 3,
   "name": "blazeufel",
   "primaryType": "fire",
   "secondaryType": "bug",
@@ -11,7 +11,7 @@
     "cobblemon.species.blazeufel.desc"
   ],
   "labels": [
-    "genpurg"
+    "genastar"
   ],
   "aspects": [],
   "abilities": [

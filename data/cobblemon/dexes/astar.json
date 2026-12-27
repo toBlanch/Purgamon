@@ -1,0 +1,12 @@
+{
+  "type": "cobblemon:simple_pokedex_def",
+  "id": "cobblemon:astar",
+  "sortOrder": 21,
+  "entries": [
+    "cobblemon:crepitule",
+    "cobblemon:flammentle",
+    "cobblemon:blazeufel",
+    "cobblemon:swalisk",
+    "cobblemon:tsunagand"
+  ]
+}

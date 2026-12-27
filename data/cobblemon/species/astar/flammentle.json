@@ -1,17 +1,17 @@
 {
   "implemented": true,
-  "nationalPokedexNumber": 1513,
-  "name": "crepitule",
+  "nationalPokedexNumber": 2,
+  "name": "flammentle",
   "primaryType": "fire",
   "secondaryType": "bug",
   "maleRatio": 0.875,
   "height": 3,
   "weight": 18,
   "pokedex": [
-    "cobblemon.species.crepitule.desc"
+    "cobblemon.species.flammentle.desc"
   ],
   "labels": [
-    "genpurg"
+    "genastar"
   ],
   "aspects": [],
   "abilities": [
@@ -22,27 +22,27 @@
     "bug"
   ],
   "baseStats": {
-    "hp": 45,
-    "attack": 25,
-    "defence": 80,
-    "special_attack": 39,
-    "special_defence": 80,
-    "speed": 40
+    "hp": 70,
+    "attack": 45,
+    "defence": 90,
+    "special_attack": 59,
+    "special_defence": 90,
+    "speed": 61
   },
   "evYield": {
     "hp": 0,
     "attack": 0,
     "defence": 0,
     "special_attack": 0,
-    "special_defence": 1,
+    "special_defence": 2,
     "speed": 0
   },
-  "baseExperienceYield": 62,
+  "baseExperienceYield": 140,
   "experienceGroup": "medium_slow",
   "catchRate": 45,
   "eggCycles": 20,
-  "baseFriendship": 50,
-  "shoulderMountable": true,
+  "baseFriendship": 70,
+  "shoulderMountable": false,
   "baseScale": 0.8,
   "hitbox": {
     "width": 0.55,
@@ -68,7 +68,7 @@
     "combat": {
       "willDefendSelf": true,
       "willDefendOwner": true,
-      "willFlee": true
+      "willFlee": false
     },
     "fireImmune": true,
     "herd": {
@@ -100,23 +100,30 @@
         "item": "minecraft:gunpowder"
       },
       {
-        "item": "cobblemon:occa_berry",
-        "percentage": 0.5
+        "item": "cobblemon:salac_berry",
+        "percentage": 1.5
       }
     ]
   },
   "moves": [
     "1:tackle",
-    "5:ember",
-    "8:leechlife",
-    "11:smokescreen",
-    "15:strugglebug",
-    "16:flamecharge",
-    "20:acidarmor",
-    "25:bugbite",
-    "32:firespin",
-    "40:overheat",
-    "48:fireblast",
+    "1:ember",
+    "1:incinerate",
+    "1:leechlife",
+    "1:smokescreen",
+    "1:strugglebug",
+    "1:flamecharge",
+    "1:acidarmor",
+    "1:bugbite",
+    "12:sandattack",
+    "17:swagger",
+    "20:firespin",
+    "28:powertrip",
+    "32:nastyplot",
+    "48:overheat",
+    "58:fireblast",
+    "63:megahorn",
+    "74:selfdestruct",
     "egg:sleeppowder",
     "egg:defog",
     "egg:partingshot",
@@ -130,33 +137,43 @@
     "tm:exhaust",
     "tm:explosion",
     "tm:firepledge",
-    "tm:flamecharge",
+    "tm:firepunch",
     "tm:flareblitz",
+    "tm:flamecharge",
+    "tm:harden",
+    "tm:heatcrash",
     "tm:infestation",
+    "tm:irondefense",
     "tm:leechlife",
     "tm:poisongas",
     "tm:poisonpowder",
     "tm:poisonsting",
     "tm:protect",
+    "tm:ragepowder",
     "tm:scorchingsands",
     "tm:skittersmack",
+    "tm:sludgebomb",
     "tm:smog",
+    "tm:taunt",
+    "tm:trailblaze",
+    "tm:temperflare",
     "tm:uturn",
-    "tm:trailblaze"
+    "tm:venoshock"
   ],
+  "preEvolution": "crepitule",
   "evolutions": [
     {
-      "id": "crepitule_flammentle",
+      "id": "flammentle_blazeufel",
       "variant": "level_up",
-      "result": "flammentle",
+      "result": "blazeufel",
       "consumeHeldItem": false,
       "learnableMoves": [
-        "incinerate"
+        "flamethrower"
       ],
       "requirements": [
         {
           "variant": "level",
-          "minLevel": 17
+          "minLevel": 36
         }
       ]
     }
