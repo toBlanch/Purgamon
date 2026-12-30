@@ -15,7 +15,8 @@
   ],
   "aspects": [],
   "abilities": [
-    "elpipasabilitytemp"
+    "elpipasabilitytemp",
+    "h:elpipasabilitytemp"
   ],
   "eggGroups": [
     "dragon",
@@ -83,5 +84,31 @@
   "moves": [
   ],
   "preEvolution": "sleepypas",
-  "evolutions": [ ]
+  "evolutions": [ ],
+  "forms": [
+    {
+      "name": "Flaming",
+      "primaryType": "Dragon",
+      "secondaryType": "Fire",
+      "pokedex": [
+        "cobblemon.species.elpipas-flaming.desc"
+      ],
+      "aspects": [
+        "flaming"
+      ],
+      "abilities": [
+        "elpipasabilityfiretemp",
+        "h:elpipasabilityfiretemp"
+      ],
+      "baseStats": {
+        "hp": 115,
+        "attack": 80,
+        "defence": 70,
+        "special_attack": 110,
+        "special_defence": 80,
+        "speed": 110
+      },
+      "battleOnly": false
+    }
+  ]
 }

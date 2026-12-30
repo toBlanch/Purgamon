@@ -144,25 +144,11 @@
     {
       "name": "Berserk",
       "primaryType": "steel",
-      "maleRatio": -1,
-      "height": 2,
-      "weight": 3600,
       "pokedex": [
         "cobblemon.species.ryunit-berserk.desc"
       ],
-      "labels": [
-        "genpurg"
-      ],
       "aspects": [
         "berserk"
-      ],
-      "abilities": [
-        "backunit",
-        "h:backunit"
-      ],
-      "eggGroups": [
-        "mineral",
-        "dragon"
       ],
       "baseStats": {
         "hp": 101,
@@ -172,63 +158,6 @@
         "special_defence": 60,
         "speed": 110
       },
-      "evYield": {
-        "hp": 0,
-        "attack": 0,
-        "defence": 0,
-        "special_attack": 3,
-        "special_defence": 0,
-        "speed": 0
-      },
-      "baseExperienceYield": 234,
-      "experienceGroup": "medium_slow",
-      "catchRate": 45,
-      "eggCycles": 25,
-      "baseFriendship": 0,
-      "baseScale": 0.75,
-      "hitbox": {
-        "width": 2.1,
-        "height": 4.5,
-        "fixed": false
-      },
-      "behaviour": {
-        "moving": {
-          "fly": {
-            "canFly": false
-          },
-          "swim": {
-            "avoidsWater": true
-          }
-        },
-        "resting": {
-          "canSleep": true,
-          "light": "0-3",
-          "willSleepOnBed": false,
-          "drowsyChance": 0.0333,
-          "rouseChance": 0.0042
-        },
-        "combat": {
-          "willDefendOwner": true
-        }
-      },
-      "drops": {
-        "amount": 3,
-        "entries": [
-          {
-            "item": "iron_ingot",
-            "quantityRange": "0-3"
-          },
-          {
-            "item": "bone",
-            "quantityRange": "1-2"
-          },
-          {
-            "item": "cobblemon:jaw_fossil",
-            "percentage": 1
-          }
-        ]
-      },
-      "evolutions": [],
       "battleOnly": true
     }
   ]

@@ -1,0 +1,6 @@
+{
+  "keys": ["flaming"],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}
