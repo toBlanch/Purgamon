@@ -10,6 +10,28 @@ Please note that the full functionality is only supported in Cobblemon 1.8+. For
 Download the latest source code from the [releases](https://github.com/toBlanch/Purgamon/releases)
 * Extract the folder
 * Place the extracted folder in your world's datapacks folder
+* To add the fakemon as starters:
+  * Go to your Minecraft's config folder
+  * Open the Cobblemon folder
+  * Open main.json
+  * Set exportStarterConfig to true
+  * Load the game and a world, starters.json should be generated in the same folder as main.json
+  * Add a comma after the Special category and add the following:
+```
+    {
+      "name": "Purgamon",
+      "order": -100,
+      "displayName": "cobblemon.starterselection.category.purgamon",
+      "pokemon": [
+        "Baitellapup level=10",
+        "Ryuka level=10",
+        "Crepitule level=10",
+        "Geomite level=10",
+        "Larvibon level=10"
+      ],
+      "randomStarter": false
+    }
+```
 
 ## Installation for a client / user
 * Download the latest source code from the [assets releases](https://github.com/toBlanch/Purgamon-Assets/releases)
