@@ -1,0 +1,87 @@
+{
+  "implemented": true,
+  "nationalPokedexNumber": 25,
+  "name": "Elpipas",
+  "primaryType": "dragon",
+  "secondaryType": "poison",
+  "maleRatio": 0.5,
+  "height": 15,
+  "weight": 1026,
+  "pokedex": [
+    "cobblemon.species.elpipas.desc"
+  ],
+  "labels": [
+    "genpurg"
+  ],
+  "aspects": [],
+  "abilities": [
+    "elpipasabilitytemp"
+  ],
+  "eggGroups": [
+    "dragon",
+    "monster"
+  ],
+  "baseStats": {
+    "hp": 115,
+    "attack": 110,
+    "defence": 80,
+    "special_attack": 80,
+    "special_defence": 70,
+    "speed": 110
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 3,
+    "speed": 0
+  },
+  "baseExperienceYield": 250,
+  "experienceGroup": "medium_slow",
+  "catchRate": 10,
+  "eggCycles": 20,
+  "baseFriendship": 20,
+  "shoulderMountable": false,
+  "baseScale": 1,
+  "hitbox": {
+    "width": 1,
+    "height": 1,
+    "fixed": false
+  },
+  "behaviour": {
+    "moving": {
+      "fly": {
+        "canFly": true
+      },
+      "swim": {
+        "avoidsWater": true
+      }
+    },
+    "resting": {
+      "willSleepOnBed": true,
+      "drowsyChance": 0.0333,
+      "rouseChance": 0.0042
+    },
+    "combat": {
+      "willDefendOwner": true
+    }
+  },
+  "drops": {
+    "amount": 2,
+    "entries": [
+      {
+        "item": "cobblemon:dragon_fang",
+        "percentage": 10.0
+      },
+      {
+        "item": "cobblemon:poison_barb",
+        "percentage": 10.0
+      }
+    ]
+  },
+  "moves": [
+  ],
+  "preEvolution": "sleepypas",
+  "evolutions": [ ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "cobblemon:napypas",
+  "speciesId": "cobblemon:napypas",
+  "displayAspects": [],
+  "conditionAspects": [],
+  "forms": [
+    {
+      "displayForm": "Normal",
+      "unlockForms": [
+        "Normal"
+      ]
+    }
+  ],
+  "variations": []
+}
