@@ -85,7 +85,6 @@ Download the latest source code from the [releases](https://github.com/toBlanch/
     * Traps the opponent for 3 turns, decreasing the opponent's defence and special defence every turn the opponent is trapped
 
 ### Stril, Nospera, Atharfang and Vactua
-* UNFINISHED
 * All knowing mysterious bird things. Except the first stage. The first stage is stupid
 * Having 3 different evolutions, it's difficult to talk about an archetype, but I'm honestly not too sure what their archetype is anyway
 * Custom abilities, Ataraxia, Materia and Possession
@@ -104,6 +103,22 @@ Download the latest source code from the [releases](https://github.com/toBlanch/
     * Stealth Rock, but if it was ground type
     * After dealing damage 3 times, it gets removed
     * Cannot be cleared by hazard clearing moves. Why does Rapid Spin, Defog etc all have their own hard coded list of hazards they remove?
+
+### Napypas, Sleepypas and Elpipas
+* Something to do with Monster Hunter, I don't play that game
+* Dragon Poison or Dragon Fire, both with their own unique broken signature move
+* Custom move - Reckless charge
+    * 100bp 90% accuracy priority physical poison move
+* Custom move - Infernal flames
+    * 80bp special fire move with a 30% chance to poison, paralyse or burn
+* Custom ability - unknown name
+    * When the user first switches in, sleep for 2 turns
+    * While asleep, gain 50% damage resistance and -1 priority
+    * If hit with a contact move, the attacker takes 1/24 of their max health
+    * Depending on the form:
+        * All contact moves have a 20% chance to poison or paralyse
+        * All special moves have a 20% chance to reduce the target's defence by 1
+* Still under development since it's the newest
 
 ### Planned
 * 5 more mons are planned to be submitted
