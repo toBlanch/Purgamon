@@ -1,0 +1,15 @@
+{
+  "id": "cobblemon:sleepypas-flaming",
+  "speciesId": "cobblemon:sleepypas",
+  "displayAspects": [],
+  "conditionAspects": [],
+  "forms": [
+    {
+      "displayForm": "Flaming",
+      "unlockForms": [
+        "Flaming"
+      ]
+    }
+  ],
+  "variations": []
+}

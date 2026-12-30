@@ -14,7 +14,8 @@
   ],
   "aspects": [],
   "abilities": [
-    "runaway"
+    "elpipasabilitytemp",
+    "h:elpipasabilitytemp"
   ],
   "eggGroups": [
     "dragon",
@@ -90,6 +91,47 @@
           "minLevel": 25
         }
       ]
+    }
+  ],
+  "forms": [
+    {
+      "name": "Flaming",
+      "primaryType": "Dragon",
+      "secondaryType": "Fire",
+      "pokedex": [
+        "cobblemon.species.napypas-flaming.desc"
+      ],
+      "aspects": [
+        "flaming"
+      ],
+      "abilities": [
+        "elpipasabilityfiretemp",
+        "h:elpipasabilityfiretemp"
+      ],
+      "baseStats": {
+        "hp": 1,
+        "attack": 1,
+        "defence": 1,
+        "special_attack": 1,
+        "special_defence": 1,
+        "speed": 1
+      },
+      "evolutions": [
+        {
+          "id": "napypas_sleepypasflaming",
+          "variant": "level_up",
+          "result": "sleepypas flaming",
+          "consumeHeldItem": false,
+          "learnableMoves": [ ],
+          "requirements": [
+            {
+              "variant": "level",
+              "minLevel": 25
+            }
+          ]
+        }
+      ],
+      "battleOnly": false
     }
   ]
 }

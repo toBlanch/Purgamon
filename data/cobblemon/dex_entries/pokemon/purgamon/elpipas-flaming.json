@@ -1,0 +1,15 @@
+{
+  "id": "cobblemon:elpipas-flaming",
+  "speciesId": "cobblemon:elpipas",
+  "displayAspects": [],
+  "conditionAspects": [],
+  "forms": [
+    {
+      "displayForm": "Flaming",
+      "unlockForms": [
+        "Flaming"
+      ]
+    }
+  ],
+  "variations": []
+}
